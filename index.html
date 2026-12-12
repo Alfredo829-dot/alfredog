@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#1b130d">
+<meta name="robots" content="noindex">
+<title>AlfredoG 🤎</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-ambar">
+<div id="burst"></div>
+
+<!-- mayoría de edad -->
+<section id="gate" class="overlay hidden">
+  <div class="card center">
+    <img class="gate-av" src="img/face.jpg" alt="AlfredoG">
+    <h1>AlfredoG</h1>
+    <p>Este chat es solo para <b>mayores de 18 años</b>. AlfredoG es un personaje de IA (24 años, adulto) y solo platica por texto.</p>
+    <button id="gate-yes" class="btn big">Tengo 18 años o más</button>
+    <button id="gate-no" class="btn ghost">Soy menor</button>
+    <p class="tiny">Al entrar confirmas que eres mayor de edad. Todo se guarda solo en tu navegador.</p>
+  </div>
+</section>
+
+<!-- primer uso -->
+<section id="onb" class="overlay hidden">
+  <div class="card">
+    <div id="onb-body"></div>
+  </div>
+</section>
+
+<main id="app" class="hidden">
+  <header id="top">
+    <button id="av-btn" class="avatar-btn" aria-label="Ver a AlfredoG"><img src="img/face.jpg" alt=""></button>
+    <div class="who" id="who-btn">
+      <div class="name">AlfredoG <span class="age">· 24</span></div>
+      <div class="status" id="status">en línea</div>
+    </div>
+    <button id="menu-btn" class="icon" aria-label="Menú">⋮</button>
+  </header>
+  <div id="list" aria-live="polite"></div>
+  <div id="typing" class="hidden"><img src="img/face.jpg" alt=""><span class="dots"><i></i><i></i><i></i></span><span id="typing-t">AlfredoG está escribiendo…</span></div>
+  <footer id="composer">
+    <button id="mic" class="icon round hidden" aria-label="Hablar">🎤</button>
+    <textarea id="input" rows="1" placeholder="Escribe aquí…" enterkeyhint="send" autocomplete="off"></textarea>
+    <button id="send" class="icon round send" aria-label="Enviar">➤</button>
+  </footer>
+</main>
+
+<div id="menu" class="popup hidden"></div>
+<div id="sheet" class="overlay hidden"><div class="sheet-card"><div class="sheet-head"><b id="sheet-title"></b><button class="icon" id="sheet-x">✕</button></div><div id="sheet-body"></div></div></div>
+<div id="viewer" class="overlay hidden"><img id="viewer-img" alt=""><div class="viewer-bar"><button class="btn" id="viewer-save">💾 Guardar</button><button class="btn ghost" id="viewer-x">✕ Cerrar</button></div></div>
+<div id="toast" class="hidden"></div>
+<input type="file" id="import-file" accept=".json,.txt,application/json,text/plain" class="hidden">
+
+<script src="brain.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
